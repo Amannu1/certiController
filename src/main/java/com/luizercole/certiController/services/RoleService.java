@@ -31,7 +31,6 @@ public class RoleService {
         Optional<Role> obj = roleRepository.findById(id);
         Role entity = obj.orElseThrow(() -> new EntityNotFoundException("Entity not found"));
         return new RoleDTO(entity);
-        //test
     }
 
     @Transactional
